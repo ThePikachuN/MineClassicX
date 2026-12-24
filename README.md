@@ -15,5 +15,5 @@ link to Minecraft 26.2 zeus modded: https://thepikachun.github.io/MineClassicX/g
 link to Minecraft Classic: https://thepikachun.github.io/MineClassicX/play.html
 link to MineClassicX homepage: https://thepikachun.github.io/MineClassicX
 ## Legacy server index
-https://https://github.com/ThePikachuN/MineClassicX-legacy-server
+https://github.com/ThePikachuN/MineClassicX-legacy-server
 
